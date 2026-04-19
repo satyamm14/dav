@@ -1,0 +1,57 @@
+# 1. Write a R program to demonstrate use of the ggplot library. (5 different types of graphs)
+
+install.packages("ggplot2")
+library(ggplot2)
+
+data(mtcars)
+
+# Scatter Plot
+ggplot(mtcars, aes(x = wt, y = mpg)) +
+    geom_point() +
+    ggtitle("Scatter Plot")
+
+# Bar Chart
+ggplot(mtcars, aes(x = factor(cyl))) +
+    geom_bar() +
+    ggtitle("Bar Chart")
+
+# Histogram
+ggplot(mtcars, aes(x = mpg)) +
+    geom_histogram(binwidth = 5, fill = "blue") +
+    ggtitle("Histogram")
+
+# Box Plot
+ggplot(mtcars, aes(x = factor(cyl), y = mpg)) +
+    geom_boxplot() +
+    ggtitle("Box Plot")
+
+# Line Chart
+ggplot(mtcars, aes(x = wt, y = mpg)) +
+    geom_line() +
+    ggtitle("Line Chart")
+
+
+
+
+
+# 2. Write a R program to demonstrate use of plotly library. (5 different types of graphs)
+
+install.packages("plotly")
+library(plotly)
+
+data(mtcars)
+
+# Scatter Plot
+plot_ly(mtcars, x = ~wt, y = ~mpg, type = 'scatter', mode = 'markers')
+
+# Bar Chart
+plot_ly(mtcars, x = ~factor(cyl), type = 'bar')
+
+# Histogram
+plot_ly(mtcars, x = ~mpg, type = 'histogram')
+
+# Box Plot
+plot_ly(mtcars, x = ~factor(cyl), y = ~mpg, type = 'box')
+
+# 3D Scatter Plot
+plot_ly(mtcars, x = ~wt, y = ~mpg, z = ~hp, type = 'scatter3d', mode = 'markers')

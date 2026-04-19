@@ -1,0 +1,56 @@
+Aim: Introduction to Data analytics libraries in Python and R.
+
+Objective- Understand the use of Python and R, To effectively use libraries for data science.
+
+Description:
+
+Why Choose Python?
+
+Python is one of the most popular programming languages for data science due to its simplicity and versatility.
+
+Easy to learn and use: Python has a simple syntax that is beginner- friendly. Rich library ecosystem: Libraries like NumPy, Pandas, Matplotlib, Seaborn, and Scikit- learn make data analysis and machine learning efficient. Versatility: Python is used in data science, web development, automation, artificial intelligence, and more. Strong community support: A large community ensures continuous development, documentation, and problem- solving resources. Integration capability: Python easily integrates with databases, web applications, and big data tools.
+
+Why Choose R?
+
+R is a powerful language specifically designed for statistical computing and data analysis.
+
+Excellent for statistics: R provides advanced statistical and mathematical functions. Powerful data visualization: Packages like ggplot2 produce high- quality and customizable graphs. Extensive packages: CRAN offers thousands of packages for data analysis, bioinformatics, and research. Academic and research usage: Widely used in academia, healthcare, and research fields. Data exploration: Ideal for exploratory data analysis and hypothesis testing.
+
+R vs Python: Key Differences
+
+1 Purpose Built for statistics & visualization General-purpose, versatile 2 Ease of Learning Slightly steeper for Easier for beginners programmers 3 Libraries Ecosystem Strong for stats and Broader, includes visualization ML, web, cloud, etc. 4 Application Research & Production, exploratory analysis deployment & analytics 5 Community Focus Academic & research Large developer and community industry community 6 Visualization Best-in-class with Flexible with many ggplot2 options 7 Performance with Big Data Good for medium Better integration data, less scalable with big-data tools 8 Integration/Deployment Limited Excellent 9 Machine Learning Good but limited Industry standard 10 Typical Users Statisticians, Developers, researchers engineers, data scientists
+
+5 Scikit- learn Used for machine learning and predictive modeling
+
+train_test_split() – splits data into training and testing sets
+fit() – trains the model
+predict() – makes predictions
+accuracy_score() – evaluates model accuracy
+
+Common IDEs
+
+An Integrated Development Environment (IDE) is a software application that provides tools to write, edit, run, and debug code efficiently.
+
+1. Visual Studio Code (VS Code)
+
+A lightweight and powerful IDE that supports multiple programming languages such as Python, R, Java, and C++. It offers extensions, debugging tools, and Git integration.
+
+2. PyCharm
+
+An IDE specially designed for Python development. It provides smart code completion, debugging, and support for data science libraries.
+
+3. RStudio
+
+A popular IDE for R programming. It provides an integrated console, script editor, data visualization tools, and package management.
+
+4. Jupyter Notebook
+
+An interactive environment mainly used for data analysis and machine learning. It allows users to combine code, output, and documentation in one place.
+
+5. Spyder
+
+An open- source IDE mainly used for scientific computing and data analysis in Python. It includes an editor, console, and variable explorer.
+
+Conclusion
+
+Programming languages such as Python and R play a crucial role in data analysis, visualization, and machine learning. Their rich collection of packages makes complex tasks easier and more efficient. IDEs further enhance productivity by providing an organized environment for coding, debugging, and testing programs. By using appropriate packages and IDEs, developers and data analysts can build accurate, efficient, and scalable solutions.

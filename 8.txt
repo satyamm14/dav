@@ -1,0 +1,37 @@
+# Program 1: Scatter Plot
+
+import seaborn as sns
+import matplotlib.pyplot as plt
+import pandas as pd
+
+# Creating a suitable dataset
+data = {
+    'Study_Hours': [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+    'Test_Scores': [50, 55, 60, 65, 70, 75, 82, 88, 92, 98]
+}
+df = pd.DataFrame(data)
+
+# Creating the Scatter Plot
+sns.set_theme(style="darkgrid")
+sns.scatterplot(x='Study_Hours', y='Test_Scores', data=df, color='blue', s=100)
+
+plt.title('Study Hours vs Test Scores')
+plt.xlabel('Hours Studied')
+plt.ylabel('Score Obtained')
+plt.show()
+
+# Program 2: Pie Chart for Cars Data (Matplotlib)
+
+import matplotlib.pyplot as plt
+
+# Data for car brands
+car_brands = ['Toyota', 'Volkswagen', 'Ford', 'Honda', 'Hyundai']
+market_share = [25, 20, 15, 25, 15]
+colors = ['#ff9999', '#66b3ff', '#99ff99', '#ffcc99', '#c2c2f0']
+
+# Creating the Pie Chart
+plt.figure(figsize=(8, 6))
+plt.pie(market_share, labels=car_brands, autopct='%1.1f%%', startangle=140, colors=colors, explode=(0.1, 0, 0, 0, 0), shadow=True)
+plt.title('Global Car Brand Market Share')
+plt.axis('equal')  # Ensures the pie is drawn as a circle.
+plt.show()

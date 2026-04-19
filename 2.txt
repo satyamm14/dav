@@ -1,0 +1,62 @@
+AIM: Implement R/Python Program for Simple Linear Regression
+
+## Description:
+
+Simple Linear Regression is a statistical and mathematical method used to study, measure, and model the relationship between two quantitative variables, where one variable is independent (predictor variable) and the other is dependent (response variable). It assumes that the relationship between these two variables can be represented by a straight line.
+
+The main purpose of simple linear regression is to predict the value of the dependent variable based on the known value of the independent variable and to understand how changes in the independent variable affect the dependent variable.
+
+The general mathematical equation for a linear regression is -
+
+\[y = ax + b\]
+
+Following is the description of the parameters used -
+
+y is the response variable. x is the predictor variable. a and b are constants which are called the coefficients.
+
+## Steps for Simple Linear Regression
+
+Step 1: Import required libraries/packages
+
+Step 2: Provide the dataset
+
+Step 3: Separate independent and dependent variables
+
+Step 4: Create and train the regression model
+
+Step 5: Predict output values
+
+Step 6: Display coefficients
+
+Step 7: Plot the regression line
+
+# PROGRAM:
+
+```python
+#Import libraries
+import numpy as np
+from sklearn.linear_model import LinearRegression
+import matplotlib.pyplot as plt
+
+# Sample data
+X = np.array([1, 2, 3, 4, 5]).reshape(-1, 1)
+Y = np.array([2, 4, 5, 4, 6])
+
+# Create and train model
+model = LinearRegression()
+model.fit(X, Y)
+
+# Predict values
+Y_pred = model.predict(X)
+
+# Print coefficients
+print("Intercept:", model.intercept_)
+print("Slope:", model.coef_)
+
+# Plot regression line
+plt.scatter(X, Y)
+plt.plot(X, Y_pred)
+plt.xlabel("Independent Variable (X)")
+plt.ylabel("Dependent Variable (Y)")
+plt.title("Simple Linear Regression")
+plt.show()
